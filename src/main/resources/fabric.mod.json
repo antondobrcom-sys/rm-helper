@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "raidminehelper",
+  "version": "${version}",
+  "name": "RM Helper",
+  "description": "Бинды на быстрое использование предметов (трапка, пласт, дезориентация и др.) для сервера RaidMine.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.raidminehelper.RaidMineHelperClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
